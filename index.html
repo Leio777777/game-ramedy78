@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GameFix Hub | حلول مشاكل الألعاب</title>
+    <meta
+      name="description"
+      content="موقع عربي سريع ومميز لحل مشاكل الألعاب مع فيديوهات وواجهة سلسة ووضع داكن وفاتح."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&family=Chakra+Petch:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root{color-scheme:dark;--bg:#071018;--bg-alt:#0d1b28;--panel:rgba(12,25,38,.76);--line:rgba(159,215,255,.12);--text:#ebf5ff;--muted:#9db4c7;--accent:#72f2c1;--accent-2:#4ea7ff;--accent-3:#ff8b57;--shadow:0 24px 60px rgba(0,0,0,.28);--glow:rgba(114,242,193,.18);--glow-2:rgba(78,167,255,.18);--header:rgba(6,15,24,.72)}
+      body.light-mode{color-scheme:light;--bg:#f4f8ff;--bg-alt:#dfeeff;--panel:rgba(255,255,255,.8);--line:rgba(26,52,91,.1);--text:#14233d;--muted:#5b7092;--accent:#009c84;--accent-2:#266dff;--accent-3:#ff7a45;--shadow:0 24px 60px rgba(55,101,165,.16);--glow:rgba(0,156,132,.13);--glow-2:rgba(38,109,255,.12);--header:rgba(244,248,255,.74)}
+      *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;min-height:100vh;font-family:"Tajawal",sans-serif;color:var(--text);background:radial-gradient(circle at 10% 12%,var(--glow),transparent 26%),radial-gradient(circle at 88% 20%,rgba(255,139,87,.14),transparent 18%),radial-gradient(circle at 60% 78%,var(--glow-2),transparent 28%),linear-gradient(135deg,var(--bg) 0%,var(--bg-alt) 100%);transition:background .35s ease,color .35s ease;overflow-x:hidden}body::before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.35;background-image:linear-gradient(rgba(255,255,255,.03) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.03) 1px,transparent 1px);background-size:42px 42px;mask-image:linear-gradient(to bottom,rgba(0,0,0,.8),transparent)}a,button,input{-webkit-tap-highlight-color:transparent}img,iframe{max-width:100%;display:block}button,input{font:inherit}.container{width:min(1180px,calc(100% - 28px));margin:0 auto}
+      .site-header{position:sticky;top:0;z-index:20;padding:14px 0;background:linear-gradient(to bottom,var(--header),transparent)}.panel{border:1px solid var(--line);border-radius:28px;background:var(--panel);backdrop-filter:blur(16px);box-shadow:var(--shadow)}.nav-shell{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:14px 18px}.brand{display:flex;align-items:center;gap:14px}.brand-mark{width:52px;height:52px;border-radius:18px;display:grid;place-items:center;background:linear-gradient(135deg,var(--accent),var(--accent-2));color:#041017;font:700 1.1rem/1 "Chakra Petch",sans-serif}.brand h1,.brand p,.hero-title,.section-head h2,.issue-card h3,.video-card h3,.step-card h3,.library-card h3,.faq-item h3{margin:0}.brand h1{font-size:1.08rem}.brand p,.hero-text,.section-head p,.issue-card p,.video-card p,.step-card p,.library-card p,.faq-item p,.contact-card p{color:var(--muted);line-height:1.8}
+      .nav-links,.hero-actions,.hero-stats,.mini-grid,.chips,.contact-actions,.retro-filters,.retro-meta{display:flex;gap:12px;flex-wrap:wrap}.nav-links{justify-content:center}.nav-links a,.btn,.chip,.retro-filter{text-decoration:none;color:var(--text);border-radius:999px;transition:transform .22s ease,background .22s ease,border-color .22s ease}.nav-links a{padding:10px 14px}.nav-links a:hover,.btn:hover,.chip:hover,.retro-filter:hover{transform:translateY(-2px)}.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 20px;border:1px solid transparent;cursor:pointer}.btn-primary{background:linear-gradient(135deg,var(--accent),var(--accent-2));color:#051117;font-weight:800}.btn-secondary,.chip,.retro-filter{background:rgba(255,255,255,.05);border:1px solid var(--line)}
+      .theme-toggle{--toggle-x:50%;position:relative;display:inline-flex;align-items:center;gap:14px;min-width:220px;padding:10px 16px 10px 18px;border:1px solid var(--line);border-radius:999px;background:radial-gradient(circle at var(--toggle-x) 50%,rgba(255,255,255,.18),transparent 32%),linear-gradient(135deg,rgba(255,255,255,.12),rgba(255,255,255,.03));color:var(--text);cursor:pointer;overflow:hidden}.theme-toggle::after{content:"";position:absolute;inset:1px;border-radius:999px;background:linear-gradient(90deg,transparent,rgba(255,255,255,.09),transparent);transform:translateX(var(--sheen,-120%));transition:transform .45s ease}.eye-toggle{position:relative;width:88px;height:44px;flex:0 0 auto}.eye-shape{position:absolute;inset:0;border-radius:999px;background:linear-gradient(135deg,rgba(255,255,255,.18),rgba(255,255,255,.06));border:1px solid rgba(255,255,255,.16);box-shadow:inset 0 1px 0 rgba(255,255,255,.2)}.eye-shape::before,.eye-shape::after{content:"";position:absolute;left:6px;right:6px;height:15px;background:rgba(255,255,255,.08);border-radius:999px;transition:transform .34s ease}.eye-shape::before{top:-1px;transform-origin:top center}.eye-shape::after{bottom:-1px;transform-origin:bottom center}.eye-ball{position:absolute;top:50%;left:50%;width:40px;height:40px;border-radius:50%;transform:translate(-50%,-50%);background:radial-gradient(circle at 35% 35%,#ffffff 0 30%,#d7ebff 31%,#9acdf8 61%,#1f3550 100%);box-shadow:0 0 0 3px rgba(255,255,255,.08), inset 0 -6px 14px rgba(0,0,0,.18)}.eye-iris{position:absolute;top:50%;left:50%;width:20px;height:20px;border-radius:50%;transform:translate(var(--iris-x,-50%),var(--iris-y,-50%));background:radial-gradient(circle at 40% 40%,#6cf4cb 0 22%,#1a8dbb 55%,#0a1b2a 100%);transition:transform .14s ease}.eye-pupil{position:absolute;top:50%;left:50%;width:8px;height:8px;border-radius:50%;transform:translate(-50%,-50%);background:#02080f}.eye-glint{position:absolute;top:10px;left:12px;width:7px;height:7px;border-radius:50%;background:rgba(255,255,255,.9);box-shadow:7px 5px 0 -2px rgba(255,255,255,.55)}body.light-mode .eye-shape::before,body.light-mode .eye-shape::after{transform:scaleY(.82)}body.light-mode .eye-ball{background:radial-gradient(circle at 35% 35%,#fff9dd 0 32%,#ffe7a6 33%,#ffc768 64%,#7d4d1b 100%)}
+      .hero,.section{padding:30px 0}.hero-grid,.categories-grid,.issues-grid,.steps-grid,.video-grid,.library-grid,.faq-grid,.retro-grid,.retro-stats{display:grid;gap:16px}.hero-grid{grid-template-columns:1.25fr .95fr}.hero-card,.hero-panel,.search-panel,.category-card,.issue-card,.step-card,.library-card,.faq-item,.contact-card,.retro-shell,.retro-card,.retro-search{padding:22px}.pill,.issue-tag,.retro-badge,.retro-tag,.retro-status{display:inline-flex;align-items:center;padding:8px 14px;border-radius:999px;border:1px solid var(--line)}.pill{color:var(--muted);background:rgba(255,255,255,.06)}.hero-title,.section-head h2,.retro-title{font-family:"Chakra Petch","Tajawal",sans-serif;line-height:1.02}.hero-title{margin:18px 0 12px;font-size:clamp(2.5rem,5vw,4.8rem)}.hero-title span,.section-label,.issue-tag,.retro-badge,.retro-tag{color:var(--accent)}.hero-stats{margin-top:26px}.stats-card,.signal-row,.mini-card,.retro-stat{flex:1 1 160px;padding:16px;border-radius:22px;background:rgba(255,255,255,.05);border:1px solid var(--line)}.stats-card strong,.step-number,.retro-stat strong{display:block;margin-bottom:8px;font-family:"Chakra Petch",sans-serif}.signal-board{display:grid;gap:12px}.signal-row{display:flex;align-items:center;justify-content:space-between}.signal-row span:last-child{color:var(--accent);font-weight:700}
+      .section-head{display:flex;align-items:end;justify-content:space-between;gap:18px;margin-bottom:18px}.section-head h2{font-size:clamp(1.8rem,3vw,3rem)}.section-label{letter-spacing:.08em;font-family:"Chakra Petch",sans-serif}.search-row,.retro-search-row{display:grid;grid-template-columns:1.25fr auto;gap:12px}.search-box,.retro-search-box{width:100%;min-height:58px;padding:0 18px;border-radius:18px;border:1px solid var(--line);background:rgba(255,255,255,.06);color:var(--text)}.search-meta{margin-top:16px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}.categories-grid{grid-template-columns:repeat(4,minmax(0,1fr))}.issues-grid,.video-grid,.retro-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.steps-grid{grid-template-columns:repeat(4,minmax(0,1fr))}.library-grid,.faq-grid,.retro-stats{grid-template-columns:repeat(2,minmax(0,1fr))}.issue-card ul{margin:14px 0 0;padding:0 18px 0 0}.issue-card li{margin-bottom:8px;line-height:1.7}.empty-state,.retro-empty{margin-top:16px;padding:18px;border-radius:22px;border:1px dashed var(--line);color:var(--muted);text-align:center}.step-number{width:52px;height:52px;border-radius:16px;display:grid;place-items:center;background:linear-gradient(135deg,var(--accent-2),var(--accent-3));color:#fff;font-size:1.3rem}
+      .video-card{overflow:hidden;border:1px solid var(--line);border-radius:28px;background:var(--panel)}.video-media,.video-frame{width:100%;aspect-ratio:16/9}.video-media{position:relative;border:0;background-size:cover;background-position:center;cursor:pointer}.video-media::before{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(4,12,18,.86),rgba(4,12,18,.12))}.video-play{position:absolute;inset:auto auto 18px 18px;width:58px;height:58px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,var(--accent),var(--accent-2));color:#06141e;z-index:1}.video-caption{position:absolute;right:18px;left:90px;bottom:24px;z-index:1;color:#eff7ff}.video-copy{padding:18px}.retro-shell{position:relative;overflow:hidden;background:linear-gradient(145deg,rgba(11,23,40,.9),rgba(14,37,48,.9));border:1px solid rgba(114,242,193,.18)}body.light-mode .retro-shell{background:linear-gradient(145deg,rgba(255,255,255,.92),rgba(238,246,255,.92))}.retro-shell::before{content:"";position:absolute;inset:-30% auto auto -8%;width:320px;height:320px;border-radius:50%;background:radial-gradient(circle,rgba(114,242,193,.14),transparent 62%)}.retro-shell::after{content:"";position:absolute;inset:auto -10% -30% auto;width:320px;height:320px;border-radius:50%;background:radial-gradient(circle,rgba(78,167,255,.15),transparent 62%)}.retro-header{position:relative;display:grid;grid-template-columns:1.15fr .85fr;gap:18px;align-items:start;margin-bottom:20px}.retro-title{margin:14px 0 10px;font-size:clamp(2rem,4vw,3.3rem)}.retro-sub{color:var(--muted);line-height:1.8}.retro-badge{background:rgba(114,242,193,.08)}.retro-stats{position:relative}.retro-stat small,.retro-meta-note,.retro-card p,.retro-specs li{color:var(--muted)}.retro-search{position:relative;margin-bottom:18px}.retro-results{color:var(--muted)}.retro-filters{margin-top:14px}.retro-filter.active{background:linear-gradient(135deg,var(--accent),var(--accent-2));color:#06141e;border-color:transparent;font-weight:800}.retro-grid{position:relative}.retro-card{position:relative;overflow:hidden;display:block;color:inherit;text-decoration:none;cursor:pointer}.retro-card:hover{transform:translateY(-4px)}.retro-top{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;margin-bottom:12px}.retro-card h3{margin:0 0 8px;font-size:1.18rem}.retro-status{padding:6px 12px;font-size:.9rem}.retro-status.ready{background:rgba(114,242,193,.09);color:var(--accent)}.retro-status.setup{background:rgba(255,139,87,.1);color:var(--accent-3)}.retro-meta{margin:14px 0}.retro-tag{padding:6px 10px;font-size:.9rem;background:rgba(255,255,255,.04)}.retro-specs{margin:0;padding:0 18px 0 0;line-height:1.7}.retro-actions{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:16px}.retro-link{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 16px;border-radius:14px;background:linear-gradient(135deg,var(--accent-2),var(--accent));color:#06141e;text-decoration:none;font-weight:700}.retro-note{font-size:.92rem;color:var(--muted)}.contact-card{display:grid;grid-template-columns:1.1fr .9fr;gap:18px;align-items:center}.reveal{opacity:0;transform:translateY(20px);transition:opacity .55s ease,transform .55s ease}.reveal.is-visible{opacity:1;transform:translateY(0)}.delay-1{transition-delay:.06s}.delay-2{transition-delay:.12s}.delay-3{transition-delay:.18s}.footer{padding:26px 0 38px;color:var(--muted)}
+      @media (max-width:1100px){.hero-grid,.categories-grid,.issues-grid,.steps-grid,.video-grid,.library-grid,.faq-grid,.contact-card,.retro-grid,.retro-header,.retro-stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+      @media (max-width:860px){.site-header{position:static}.nav-shell,.section-head,.search-meta,.contact-card,.retro-header{display:grid}.nav-links,.contact-actions,.retro-actions{justify-content:center}.theme-toggle{width:100%;justify-content:space-between}.hero-grid,.categories-grid,.issues-grid,.steps-grid,.video-grid,.library-grid,.faq-grid,.search-row,.contact-card,.retro-grid,.retro-header,.retro-stats,.retro-search-row{grid-template-columns:1fr}.hero-title{font-size:clamp(2.2rem,12vw,3.6rem)}.retro-card{padding:18px}.retro-actions{flex-direction:column;align-items:stretch}.retro-link{text-align:center}}
+      @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+    </style>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container">
+        <div class="nav-shell panel">
+          <div class="brand">
+            <div class="brand-mark">GF</div>
+            <div><h1>GameFix Hub</h1><p>حلول ألعاب سريعة بشكل عصري وخفيف</p></div>
+          </div>
+          <nav class="nav-links" aria-label="التنقل الرئيسي">
+            <a href="#issues">المشاكل</a><a href="#videos">الفيديوهات</a><a href="#retro-zone">الألعاب القديمة</a><a href="#library">المكتبة</a><a href="#faq">الأسئلة</a>
+          </nav>
+          <button class="theme-toggle" id="themeToggle" type="button" aria-label="تبديل الوضع الداكن والفاتح">
+            <span id="themeLabel">الوضع الفاتح</span>
+            <span class="eye-toggle" aria-hidden="true">
+              <span class="eye-shape"></span>
+              <span class="eye-ball">
+                <span class="eye-iris" id="eyeIris"><span class="eye-pupil"></span></span>
+                <span class="eye-glint"></span>
+              </span>
+            </span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container hero-grid">
+          <div class="hero-card panel reveal is-visible">
+            <span class="pill">منصة عربية لحل مشاكل الألعاب على الكمبيوتر والهواتف</span>
+            <h2 class="hero-title">خلّي لعبتك <span>تشتغل بسلاسة</span> من أول محاولة</h2>
+            <p class="hero-text">الموقع ده بيجمع أشهر مشاكل الألعاب في مكان واحد: كراش، تهنيج، دروب فريمات، مشاكل النت، فشل التثبيت، الصوت، الدراع، والملفات الناقصة. كل مشكلة معها خطوات واضحة وفيديو مناسب.</p>
+            <div class="hero-actions"><a class="btn btn-primary" href="#issues">ابدأ في الحل الآن</a><a class="btn btn-secondary" href="#videos">شوف الفيديوهات</a></div>
+            <div class="hero-stats">
+              <div class="stats-card"><strong>18+</strong><span>مشكلة مشروحة</span></div>
+              <div class="stats-card"><strong>6</strong><span>فيديوهات عملية</span></div>
+              <div class="stats-card"><strong>100%</strong><span>متجاوب للموبايل والكمبيوتر</span></div>
+            </div>
+          </div>
+          <aside class="hero-panel panel reveal delay-1 is-visible">
+            <div class="pill">لوحة متابعة ذكية</div>
+            <div class="signal-board">
+              <div class="signal-row"><span>حالة الأداء</span><span>مستقر</span></div>
+              <div class="signal-row"><span>فريمات منخفضة</span><span>حلول جاهزة</span></div>
+              <div class="signal-row"><span>كراش بعد التحديث</span><span>دليل فوري</span></div>
+              <div class="signal-row"><span>صوت أو كنترولر</span><span>تشخيص سريع</span></div>
+            </div>
+            <div class="mini-grid">
+              <div class="mini-card"><strong>واجهة مريحة</strong><p class="hero-text">أنيميشن هادئ وتحركات محسوبة علشان الأداء يفضل ناعم.</p></div>
+              <div class="mini-card"><strong>الوضع الذكي</strong><p class="hero-text">زرار الثيم بيتفاعل مع الماوس من غير حمل تقيل.</p></div>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <section class="section" id="categories">
+        <div class="container">
+          <div class="section-head"><div><div class="section-label">HOT ZONES</div><h2>أقسام المشاكل الأكثر طلبًا</h2></div><p>كل قسم بيجمع نوع المشاكل المتشابهة علشان تلاقي الحل أسرع.</p></div>
+          <div class="categories-grid">
+            <article class="category-card panel reveal"><strong>الأداء والفريمات</strong><p class="hero-text">FPS drops، تهنيج، shader compilation، واستهلاك الموارد.</p></article>
+            <article class="category-card panel reveal delay-1"><strong>التشغيل والكراش</strong><p class="hero-text">اللعبة لا تفتح، تقفل بعد دقائق، أو تظهر شاشة سوداء.</p></article>
+            <article class="category-card panel reveal delay-2"><strong>الشبكة والأونلاين</strong><p class="hero-text">Ping، NAT، disconnect، مشاكل اللوبي والمطابقة.</p></article>
+            <article class="category-card panel reveal delay-3"><strong>التثبيت والملفات</strong><p class="hero-text">DLL، ملفات ناقصة، launcher، وتعطل التثبيت أو التحديث.</p></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="issues">
+        <div class="container">
+          <div class="section-head"><div><div class="section-label">ISSUES DB</div><h2>ابحث عن المشكلة اللي عندك</h2></div><p>اكتب اسم المشكلة أو جزء منها، أو اضغط على التصنيفات الجاهزة.</p></div>
+          <div class="search-panel panel reveal">
+            <div class="search-row"><input id="searchInput" class="search-box" type="search" placeholder="مثال: كراش - لاج - FPS - الصوت - اليد - DLL - تحديث" /><button id="searchButton" class="btn btn-primary" type="button">ابحث</button></div>
+            <div class="search-meta"><div class="chips"><button class="chip" type="button" data-term="كراش">كراش</button><button class="chip" type="button" data-term="FPS">FPS</button><button class="chip" type="button" data-term="الشبكة">الشبكة</button><button class="chip" type="button" data-term="التثبيت">التثبيت</button><button class="chip" type="button" data-term="الصوت">الصوت</button><button class="chip" type="button" data-term="الكنترولر">الكنترولر</button></div><div class="result-count" id="resultCount">جاري تحميل قاعدة المشاكل...</div></div>
+          </div>
+          <div class="issues-grid" id="issuesGrid"></div>
+          <div class="empty-state" id="emptyState" hidden>لا توجد نتيجة مطابقة، جرّب كلمة أخرى أو اختر تصنيف مختلف.</div>
+        </div>
+      </section>
+
+      <section class="section" id="guides">
+        <div class="container">
+          <div class="section-head"><div><div class="section-label">FIX FLOW</div><h2>أفضل ترتيب لحل أي مشكلة</h2></div><p>الخطة دي بتوفر وقتك وبتقلل تجربة حلول عشوائية.</p></div>
+          <div class="steps-grid">
+            <article class="step-card panel reveal"><div class="step-number">01</div><h3>حدد نوع العطل</h3><p>هل المشكلة أداء، تشغيل، شبكة، صوت، أو تثبيت؟</p></article>
+            <article class="step-card panel reveal delay-1"><div class="step-number">02</div><h3>اختبر الحلول الخفيفة</h3><p>ابدأ بالحلول السريعة قبل أي تغييرات كبيرة.</p></article>
+            <article class="step-card panel reveal delay-2"><div class="step-number">03</div><h3>راقب النتيجة</h3><p>جرّب اللعبة بعد كل خطوة وحدها لمعرفة السبب.</p></article>
+            <article class="step-card panel reveal delay-3"><div class="step-number">04</div><h3>ارجع للفيديو</h3><p>شغّل الفيديو المناسب وخد نفس الخطوات بصريًا.</p></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="videos">
+        <div class="container">
+          <div class="section-head"><div><div class="section-label">VIDEO HELP</div><h2>فيديوهات شرح داخل الصفحة</h2></div><p>اختر الفيديو المناسب، وهيفتح داخل نفس المكان.</p></div>
+          <div class="video-grid">
+            <article class="video-card reveal"><button class="video-media" type="button" data-video-id="NcHv_CRyYso" style="background-image:url('https://i.ytimg.com/vi/NcHv_CRyYso/hqdefault.jpg')" aria-label="تشغيل فيديو حل الفريمات"><span class="video-play">▶</span><span class="video-caption">حل FPS Drops وتقطيع الألعاب</span></button><div class="video-copy"><h3>حل انخفاض الفريمات</h3><p>مناسب لو اللعبة فيها stutter أو frame drops.</p></div></article>
+            <article class="video-card reveal delay-1"><button class="video-media" type="button" data-video-id="yolcry_95rQ" style="background-image:url('https://i.ytimg.com/vi/yolcry_95rQ/hqdefault.jpg')" aria-label="تشغيل فيديو حل الكراش"><span class="video-play">▶</span><span class="video-caption">علاج الكراش والخروج المفاجئ</span></button><div class="video-copy"><h3>حل الكراش</h3><p>يفيد لو اللعبة تقفل فورًا أو بعد دقائق.</p></div></article>
+            <article class="video-card reveal delay-2"><button class="video-media" type="button" data-video-id="BjAiq0BTLOE" style="background-image:url('https://i.ytimg.com/vi/BjAiq0BTLOE/hqdefault.jpg')" aria-label="تشغيل فيديو حل الشبكة"><span class="video-play">▶</span><span class="video-caption">تقليل اللاج والـ Ping</span></button><div class="video-copy"><h3>حل مشاكل الشبكة</h3><p>مناسب للـ ping العالي ومشاكل اللوبي.</p></div></article>
+            <article class="video-card reveal"><button class="video-media" type="button" data-video-id="2p06A1QX4L8" style="background-image:url('https://i.ytimg.com/vi/2p06A1QX4L8/hqdefault.jpg')" aria-label="تشغيل فيديو حل DLL"><span class="video-play">▶</span><span class="video-caption">حل DLL والملفات الناقصة</span></button><div class="video-copy"><h3>إصلاح الملفات الناقصة</h3><p>لو في رسالة missing DLL أو ملف غير موجود.</p></div></article>
+            <article class="video-card reveal delay-1"><button class="video-media" type="button" data-video-id="Qh0L9QjVQ8E" style="background-image:url('https://i.ytimg.com/vi/Qh0L9QjVQ8E/hqdefault.jpg')" aria-label="تشغيل فيديو حل الكنترولر"><span class="video-play">▶</span><span class="video-caption">حل الكنترولر وعدم الاستجابة</span></button><div class="video-copy"><h3>إعدادات الدراع</h3><p>لو الأزرار متلخبطة أو اليد لا تعمل.</p></div></article>
+            <article class="video-card reveal delay-2"><button class="video-media" type="button" data-video-id="r1N3v7s8I4A" style="background-image:url('https://i.ytimg.com/vi/r1N3v7s8I4A/hqdefault.jpg')" aria-label="تشغيل فيديو حل الشاشة السوداء"><span class="video-play">▶</span><span class="video-caption">حل الشاشة السوداء وعدم الإقلاع</span></button><div class="video-copy"><h3>شاشة سوداء أو لا تعمل</h3><p>مناسب لو اللعبة تفتح وتعلق على شاشة سوداء.</p></div></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="library">
+        <div class="container">
+          <div class="section-head"><div><div class="section-label">QUICK LIBRARY</div><h2>مكتبة حلول سريعة</h2></div><p>ملخصات قصيرة لأشهر الحالات.</p></div>
+          <div class="library-grid">
+            <article class="library-card panel reveal"><h3>بعد التحديث اللعبة باظت</h3><p>امسح shader cache، اقفل المودات، وراجع لو نزل hotfix جديد.</p></article>
+            <article class="library-card panel reveal delay-1"><h3>اللعبة بتسحب رام كثير</h3><p>اقفل البرامج الخلفية وخفف الجودة وراقب memory leak.</p></article>
+            <article class="library-card panel reveal"><h3>الصوت متقطع أو مختفي</h3><p>راجع جهاز الإخراج الصحيح وعطّل enhancements وجرب sample rate ثابت.</p></article>
+            <article class="library-card panel reveal delay-1"><h3>التحميل بطيء جدًا</h3><p>غيّر region في المتجر وأوقف VPN وتأكد من مساحة التخزين.</p></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="retro-zone">
+        <div class="container">
+          <div class="retro-shell panel reveal">
+            <div class="retro-header">
+              <div>
+                <span class="retro-badge">RETRO DOWNLOAD HUB</span>
+                <h2 class="retro-title">قسم الألعاب القديمة كأنه موقع صغير جوه الموقع</h2>
+                <p class="retro-sub">هنا هتلاقي مكتبة منفصلة للألعاب الكلاسيكية مع بحث وفلاتر وداتا كثيرة لكل لعبة: النوع، سنة الإصدار، المساحة، النظام، وحالة التشغيل. القسم ده متفصل بصريًا علشان تحس إنك دخلت مساحة مستقلة داخل الموقع.</p>
+              </div>
+              <div class="retro-stats">
+                <div class="retro-stat"><strong>12</strong><small>لعبة قديمة في المكتبة</small></div>
+                <div class="retro-stat"><strong>4</strong><small>تصنيفات رئيسية</small></div>
+                <div class="retro-stat"><strong>PC</strong><small>تركيز على ألعاب الكمبيوتر القديمة</small></div>
+                <div class="retro-stat"><strong>Legal</strong><small>روابط جاهزة للتنزيل أو الأرشفة</small></div>
+              </div>
+            </div>
+
+            <div class="retro-search panel">
+              <div class="retro-search-row">
+                <input id="retroSearchInput" class="retro-search-box" type="search" placeholder="ابحث عن لعبة قديمة: IGI - Max Payne - Re-Volt - Midtown Madness" />
+                <button id="retroSearchButton" class="btn btn-primary" type="button">ابحث في الألعاب</button>
+              </div>
+              <div class="retro-meta">
+                <div class="retro-filters">
+                  <button class="retro-filter" type="button" data-retro-filter="الكل">الكل</button>
+                  <button class="retro-filter" type="button" data-retro-filter="سباقات">سباقات</button>
+                  <button class="retro-filter" type="button" data-retro-filter="أكشن">أكشن</button>
+                  <button class="retro-filter" type="button" data-retro-filter="تكتيك">تكتيك</button>
+                  <button class="retro-filter" type="button" data-retro-filter="مغامرات">مغامرات</button>
+                </div>
+                <div class="retro-results" id="retroResultCount">جاري تحميل مكتبة الألعاب القديمة...</div>
+              </div>
+              <div class="retro-meta-note">ملاحظة: المنطقة دي معمولة كواجهة مكتبة تنزيل منظمة. تقدر بعد كده تربط الأزرار بروابطك أو أرشيفاتك القانونية بسهولة.</div>
+            </div>
+
+            <div class="retro-grid" id="retroGrid"></div>
+            <div class="retro-empty" id="retroEmpty" hidden>لا توجد لعبة مطابقة حاليًا. جرّب اسم مختلف أو فلتر آخر.</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="faq">
+        <div class="container">
+          <div class="section-head"><div><div class="section-label">FAQ</div><h2>أسئلة تتكرر كثير</h2></div><p>إجابات سريعة قبل ما تبدأ تغييرات كبيرة.</p></div>
+          <div class="faq-grid">
+            <article class="faq-item panel reveal"><h3>أبدأ بإيه لو ماعرفش السبب؟</h3><p>ابدأ بالبحث في قاعدة المشاكل ثم جرّب Verify وتحديث تعريف الشاشة وغلق البرامج الخلفية.</p></article>
+            <article class="faq-item panel reveal delay-1"><h3>هل الموقع ينفع على الموبايل؟</h3><p>أيوه، التصميم responsive بالكامل والحركات متخففة علشان تبقى ناعمة على اللمس.</p></article>
+            <article class="faq-item panel reveal"><h3>هل الفيديوهات بتفتح جوه الصفحة؟</h3><p>أيوه، أول ما تضغط بيتحول لمشغل YouTube داخل نفس البطاقة.</p></article>
+            <article class="faq-item panel reveal delay-1"><h3>هل زرار الثيم ذكي فعلًا؟</h3><p>أيوه، بيتابع حركة الماوس فوقه ويغير اللمعة داخله بسلاسة.</p></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="contact-card panel reveal">
+            <div><div class="section-label">READY TO PLAY</div><h2 class="hero-title" style="font-size:clamp(2rem,4vw,3.2rem);margin:12px 0">ابدأ من المشكلة اللي عندك وسيب الباقي على GameFix Hub</h2><p>التصميم معمول بخفة من غير مكتبات تقيلة، علشان يفضل smooth وما يهنجش على الكمبيوتر أو الموبايل.</p></div>
+            <div class="contact-actions"><a class="btn btn-primary" href="#issues">افتح قاعدة المشاكل</a><a class="btn btn-secondary" href="#videos">شغل فيديو مناسب</a></div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer"><div class="container">GameFix Hub - تصميم عربي سريع ومميز لحل مشاكل الألعاب.</div></footer>
+
+    <script>
+      const issuesDatabase=[{tag:"الأداء",title:"انخفاض FPS ودروب فريمات مفاجئ",description:"اللعبة تشتغل ثم يحصل هبوط مفاجئ في الفريمات أو تقطيع متكرر.",steps:["اغلق البرامج الخلفية الثقيلة","حدث تعريف كرت الشاشة","قلل الظلال ورفع الدقة الديناميكية"],keywords:"fps frame drops stutter lag تقطيع فريمات الأداء"},{tag:"كراش",title:"اللعبة تقفل بعد دقائق",description:"كراش بعد 5 أو 10 دقائق غالبًا سببه حرارة أو VRAM أو مودات غير مستقرة.",steps:["راقب الحرارة واستهلاك VRAM","اعطل أي كسر سرعة","جرّب اللعب بدون مودات"],keywords:"crash after minutes حرارة vram كراش"},{tag:"إقلاع",title:"شاشة سوداء عند التشغيل",description:"اللعبة تفتح على شاشة سوداء أو تتوقف قبل القائمة الرئيسية.",steps:["شغّل اللعبة كمسؤول","جرّب وضع Windowed أو Borderless","احذف ملف الإعدادات المؤقت"],keywords:"black screen startup شاشة سوداء لا تعمل"},{tag:"صوت",title:"الصوت متقطع أو غير موجود",description:"مشكلة في الصوت داخل اللعبة فقط أو مع سماعة معيّنة.",steps:["اختر جهاز الإخراج الصحيح","عطل تحسينات الصوت","راجع إعدادات اللعبة"],keywords:"audio sound no sound crackling الصوت"},{tag:"شبكة",title:"Ping عالي ولاج في الأونلاين",description:"تقطيع في اللعب الجماعي أو تأخر ملحوظ في الاستجابة.",steps:["استخدم كابل إنترنت إن أمكن","أوقف التحميلات","اختر أقرب سيرفر"],keywords:"ping lag network latency الشبكة لاج"},{tag:"NAT",title:"فشل الدخول إلى Lobby أو NAT Strict",description:"بعض الألعاب الجماعية تحتاج NAT مفتوح أو إعداد راوتر مناسب.",steps:["فعّل UPnP","أعد تشغيل الراوتر","اختبر NAT داخل اللعبة"],keywords:"nat strict lobby party matchmaking الراوتر"},{tag:"تثبيت",title:"فشل التثبيت أو خطأ أثناء فك الملفات",description:"الملفات قد تكون تالفة أو المسار طويل أو الصلاحيات غير كافية.",steps:["استخدم مسارًا قصيرًا","تأكد من المساحة","أعد التنزيل عند CRC"],keywords:"install failed unpack crc setup التثبيت"},{tag:"ملفات",title:"رسالة DLL مفقودة أو ملف غير موجود",description:"ملفات ناقصة بسبب الحماية أو تثبيت غير كامل.",steps:["اعمل Verify","راجع quarantine","ثبت الحزم المطلوبة"],keywords:"dll missing file not found msvcp xinput الملفات dll"},{tag:"تحديث",title:"اللعبة تعطلت بعد آخر تحديث",description:"بعض التحديثات الأولى تسبب مشاكل مؤقتة في الأداء أو الاستقرار.",steps:["امسح shader cache","عطّل المودات","ابحث عن hotfix"],keywords:"update hotfix patch broke after update تحديث"},{tag:"مودات",title:"المودات سببت كراش أو تعارض",description:"المودات القديمة أو غير المتوافقة تسبب مشاكل كثيرة.",steps:["شغّل اللعبة بدون مودات","أعد تثبيت المودات واحدة واحدة","راجع إصدار كل مود"],keywords:"mods reshade conflict mod المودات"},{tag:"Shader",title:"تهنيج أول تشغيل أو Shader Compilation طويل",description:"اللعبة تبني ملفات shader أول مرة فيظهر تقطيع مؤقت.",steps:["اترك اللعبة تكمل البناء","حدث تعريف الشاشة","امسح shader cache فقط عند الضرورة"],keywords:"shader compilation stutter first launch تهنيج"},{tag:"Anti-Cheat",title:"رسالة anti-cheat أو منع تشغيل",description:"برامج خارجية أو ملفات معدلة قد تمنع تشغيل اللعبة.",steps:["أغلق البرامج فوق اللعبة","تحقق من الملفات","أعد تثبيت خدمة anti-cheat"],keywords:"anti cheat easy anti cheat battleye منع تشغيل"},{tag:"تحميل",title:"التحميل بطيء أو يوقف عند نسبة معيّنة",description:"قد يكون بسبب region أو VPN أو خلل في المتجر.",steps:["غيّر download region","أوقف VPN","تأكد من القرص"],keywords:"download slow stuck store loading التحميل"},{tag:"حرارة",title:"الجهاز يسخن واللعبة تقفل",description:"الحرارة المرتفعة قد تسبب throttling أو إغلاق مفاجئ.",steps:["نظف فتحات التهوية","راقب الحرارة","خفف الإعدادات الثقيلة"],keywords:"overheat temperature throttling حرارة يسخن"},{tag:"توافق",title:"لعبة قديمة لا تعمل على ويندوز 10 أو 11",description:"الألعاب القديمة تحتاج أحيانًا وضع توافق أو patch موثوق.",steps:["جرّب Compatibility Mode","شغّل كمسؤول","ابحث عن patch موثوق"],keywords:"old game compatibility windows 10 11 لعبة قديمة"},{tag:"Input",title:"تأخير في الماوس أو Input Lag",description:"التأخير في الاستجابة قد يكون بسبب V-Sync أو العرض.",steps:["أغلق V-Sync للتجربة","تأكد من Refresh Rate","جرّب Fullscreen"],keywords:"input lag mouse delay keyboard تأخير ماوس"},{tag:"RAM",title:"استهلاك RAM عالي وتهنيج مع الوقت",description:"قد يكون هناك memory leak أو الإعدادات أعلى من قدرة الجهاز.",steps:["اغلق البرامج الأخرى","راقب استهلاك الرام","خفف Texture Quality"],keywords:"ram memory leak freeze stutter رام"},{tag:"الكنترولر",title:"الدراع لا يعمل أو الأزرار متلخبطة",description:"بعض الألعاب تحتاج layout صحيح أو تحديث تعريف.",steps:["افصل أي يد غير مستخدمة","راجع Steam Input","حدث تعريف البلوتوث أو USB"],keywords:"controller gamepad buttons wrong الكنترولر الدراع اليد"}];
+      const retroGamesDatabase=[{title:"Project I.G.I",genre:"أكشن",year:"2000",size:"350 MB",system:"Windows XP+",status:"جاهزة",source:"Retro Vault",keywords:"igi اكشن تصويب كلاسيك",notes:["ملفات خفيفة","مناسبة للأجهزة الضعيفة","تحتاج أحيانًا وضع توافق"],link:"https://archive.org/search?query=Project+IGI"},{title:"Max Payne",genre:"أكشن",year:"2001",size:"830 MB",system:"Windows XP+",status:"جاهزة",source:"Classic Pack",keywords:"max payne بوليت تايم اكشن",notes:["قصة قوية","تشغيل سهل نسبيًا","قد تحتاج patch للشاشات الحديثة"],link:"https://archive.org/search?query=Max+Payne+PC"},{title:"Midtown Madness 2",genre:"سباقات",year:"2000",size:"620 MB",system:"Windows XP+",status:"تجهيز",source:"Archive Mirror",keywords:"midtown madness سباقات سيارات",notes:["مدينة مفتوحة","ممتازة للمحبين للكلاسيك","الأداء خفيف"],link:"https://archive.org/search?query=Midtown+Madness+2"},{title:"Re-Volt",genre:"سباقات",year:"1999",size:"430 MB",system:"Windows 98+",status:"جاهزة",source:"Retro Garage",keywords:"re-volt سباقات تحكم سيارات",notes:["سيارات صغيرة","مرح جدًا","ملائم للكيبورد"],link:"https://archive.org/search?query=Re-Volt+PC"},{title:"Commandos 2",genre:"تكتيك",year:"2001",size:"1.2 GB",system:"Windows XP+",status:"جاهزة",source:"Classic Tactics",keywords:"commandos تكتيك حرب",notes:["صعبة وممتعة","تحتاج صبر","واجهة قديمة قوية"],link:"https://archive.org/search?query=Commandos+2+PC"},{title:"Stronghold Crusader",genre:"تكتيك",year:"2002",size:"780 MB",system:"Windows XP+",status:"جاهزة",source:"Castle Archive",keywords:"stronghold crusader استراتيجية قلاع",notes:["لعبة أسطورية","مناسبة للمودات القديمة","خفيفة جدًا"],link:"https://archive.org/search?query=Stronghold+Crusader"},{title:"Prince of Persia: Sands of Time",genre:"مغامرات",year:"2003",size:"1.4 GB",system:"Windows XP+",status:"تجهيز",source:"Adventure Shelf",keywords:"prince of persia مغامرات اكشن",notes:["قصة ممتازة","باركور وألغاز","قد تحتاج widescreen fix"],link:"https://archive.org/search?query=Prince+of+Persia+Sands+of+Time+PC"},{title:"Hitman 2: Silent Assassin",genre:"أكشن",year:"2002",size:"850 MB",system:"Windows XP+",status:"جاهزة",source:"Stealth Hub",keywords:"hitman تخفي اكشن",notes:["مهمات متنوعة","أسلوب هادئ","أيقونة الكلاسيك"],link:"https://archive.org/search?query=Hitman+2+Silent+Assassin+PC"},{title:"Claw",genre:"مغامرات",year:"1997",size:"120 MB",system:"Windows 98+",status:"جاهزة",source:"Retro Vault",keywords:"claw منصات مغامرات قديمة",notes:["خفيفة جدًا","ثنائية الأبعاد","مناسبة للأجهزة القديمة"],link:"https://archive.org/search?query=Claw+Monolith"},{title:"Road Rash",genre:"سباقات",year:"1996",size:"540 MB",system:"Windows 98+",status:"جاهزة",source:"Road Archive",keywords:"road rash سباقات دراجات",notes:["كلاسيك مشهور","أسلوب لعب ممتع","تشغيله بسيط"],link:"https://archive.org/search?query=Road+Rash+PC"},{title:"Delta Force: Land Warrior",genre:"أكشن",year:"2000",size:"510 MB",system:"Windows XP+",status:"تجهيز",source:"Combat Depot",keywords:"delta force اكشن حرب",notes:["تكتيك عسكري","خفيف ومباشر","مناسب للأجهزة الضعيفة"],link:"https://archive.org/search?query=Delta+Force+Land+Warrior"},{title:"Crazy Taxi",genre:"مغامرات",year:"2002",size:"700 MB",system:"Windows XP+",status:"جاهزة",source:"Arcade Shelf",keywords:"crazy taxi اركيد سيارات",notes:["إحساس أركيد جميل","مرح سريع","واجهة تشغيل بسيطة"],link:"https://archive.org/search?query=Crazy+Taxi+PC"}];
+      const themeToggle=document.getElementById("themeToggle"),themeLabel=document.getElementById("themeLabel"),eyeIris=document.getElementById("eyeIris"),searchInput=document.getElementById("searchInput"),searchButton=document.getElementById("searchButton"),issuesGrid=document.getElementById("issuesGrid"),emptyState=document.getElementById("emptyState"),resultCount=document.getElementById("resultCount"),chips=document.querySelectorAll(".chip"),videoButtons=document.querySelectorAll(".video-media"),revealItems=document.querySelectorAll(".reveal"),retroSearchInput=document.getElementById("retroSearchInput"),retroSearchButton=document.getElementById("retroSearchButton"),retroGrid=document.getElementById("retroGrid"),retroEmpty=document.getElementById("retroEmpty"),retroResultCount=document.getElementById("retroResultCount"),retroFilters=document.querySelectorAll(".retro-filter"),themeKey="gamefix-theme",reducedMotion=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      function updateThemeText(isLight){themeLabel.textContent=isLight?"الوضع الداكن":"الوضع الفاتح"} function applyTheme(theme){const isLight=theme==="light";document.body.classList.toggle("light-mode",isLight);updateThemeText(isLight)}
+      function createIssueCard(issue,index){const delayClass=index%3===1?"delay-1":index%3===2?"delay-2":"";const card=document.createElement("article");card.className=`issue-card panel reveal ${delayClass}`.trim();card.innerHTML=`<span class="issue-tag">${issue.tag}</span><h3>${issue.title}</h3><p>${issue.description}</p><ul>${issue.steps.map((step)=>`<li>${step}</li>`).join("")}</ul>`;return card}
+      function attachReveal(targets){if(!("IntersectionObserver" in window)||reducedMotion){targets.forEach((item)=>item.classList.add("is-visible"));return}const observer=new IntersectionObserver((entries)=>{entries.forEach((entry)=>{if(entry.isIntersecting){entry.target.classList.add("is-visible");observer.unobserve(entry.target)}})},{threshold:.14});targets.forEach((item)=>observer.observe(item))}
+      function normalizeArabic(text){return text.toLowerCase().replace(/[أإآ]/g,"ا").replace(/ة/g,"ه").replace(/ى/g,"ي").replace(/fps/g,"فريمات").replace(/lag/g,"لاج").replace(/crash/g,"كراش")}
+      function renderIssues(list){issuesGrid.innerHTML="";const cards=list.map(createIssueCard);cards.forEach((card)=>issuesGrid.appendChild(card));emptyState.hidden=list.length>0;resultCount.textContent=list.length?`تم العثور على ${list.length} مشكلة مناسبة`:"لا توجد نتائج حالياً";attachReveal(cards)}
+      function filterIssues(){const term=normalizeArabic(searchInput.value.trim());const filtered=issuesDatabase.filter((issue)=>normalizeArabic(`${issue.tag} ${issue.title} ${issue.description} ${issue.steps.join(" ")} ${issue.keywords}`).includes(term));renderIssues(term?filtered:issuesDatabase)}
+      function createRetroCard(game,index){const delayClass=index%3===1?"delay-1":index%3===2?"delay-2":"";const stateClass=game.status==="جاهزة"?"ready":"setup";const card=document.createElement("a");card.className=`retro-card panel reveal ${delayClass}`.trim();card.href=game.link;card.target="_blank";card.rel="noopener noreferrer";card.innerHTML=`<div class="retro-top"><div><span class="retro-tag">${game.genre}</span><h3>${game.title}</h3><p>${game.source}</p></div><span class="retro-status ${stateClass}">${game.status}</span></div><div class="retro-meta"><span class="retro-tag">${game.year}</span><span class="retro-tag">${game.size}</span><span class="retro-tag">${game.system}</span></div><ul class="retro-specs">${game.notes.map((note)=>`<li>${note}</li>`).join("")}</ul><div class="retro-actions"><span class="retro-link">افتح رابط اللعبة</span><span class="retro-note">اضغط على أي مكان في البطاقة</span></div>`;return card}
+      function renderRetroGames(list){retroGrid.innerHTML="";const cards=list.map(createRetroCard);cards.forEach((card)=>retroGrid.appendChild(card));retroEmpty.hidden=list.length>0;retroResultCount.textContent=list.length?`تم العثور على ${list.length} لعبة قديمة`:"لا توجد نتائج في المكتبة";attachReveal(cards)}
+      function filterRetroGames(term="",filter="الكل"){const normalizedTerm=normalizeArabic(term.trim());const filtered=retroGamesDatabase.filter((game)=>{const matchesFilter=filter==="الكل"||game.genre===filter;const haystack=normalizeArabic(`${game.title} ${game.genre} ${game.source} ${game.keywords} ${game.notes.join(" ")}`);const matchesSearch=!normalizedTerm||haystack.includes(normalizedTerm);return matchesFilter&&matchesSearch});renderRetroGames(filtered)}
+      function activateVideo(button){const videoId=button.dataset.videoId;if(!videoId)return;const frame=document.createElement("iframe");frame.className="video-frame";frame.src=`https://www.youtube-nocookie.com/embed/${videoId}?autoplay=1&rel=0`;frame.title="مشغل فيديو يوتيوب";frame.loading="lazy";frame.allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture";frame.allowFullscreen=true;frame.referrerPolicy="strict-origin-when-cross-origin";button.replaceWith(frame)}
+      let toggleFrame=null,pointerTargetX=50,pointerCurrentX=50; function animateToggleGlow(){pointerCurrentX+=(pointerTargetX-pointerCurrentX)*.18;themeToggle.style.setProperty("--toggle-x",`${pointerCurrentX}%`);if(Math.abs(pointerTargetX-pointerCurrentX)>.1){toggleFrame=window.requestAnimationFrame(animateToggleGlow)}else{toggleFrame=null}}
+      function setTogglePointer(percent){pointerTargetX=Math.max(8,Math.min(92,percent));if(!toggleFrame)toggleFrame=window.requestAnimationFrame(animateToggleGlow)} function handleTogglePointer(event){if("touches" in event)return;const rect=themeToggle.getBoundingClientRect();setTogglePointer(((event.clientX-rect.left)/rect.width)*100)}
+      function moveEye(clientX,clientY){const rect=themeToggle.getBoundingClientRect();const centerX=rect.left+rect.width*.78;const centerY=rect.top+rect.height*.5;const dx=Math.max(-7,Math.min(7,(clientX-centerX)*.06));const dy=Math.max(-5,Math.min(5,(clientY-centerY)*.06));eyeIris.style.setProperty("--iris-x",`${-50+dx}%`);eyeIris.style.setProperty("--iris-y",`${-50+dy}%`)}
+      const savedTheme=localStorage.getItem(themeKey);applyTheme(savedTheme==="light"?"light":"dark");renderIssues(issuesDatabase);renderRetroGames(retroGamesDatabase);attachReveal([...revealItems]);setTogglePointer(document.body.classList.contains("light-mode")?26:74);
+      themeToggle.addEventListener("click",()=>{const nextTheme=document.body.classList.contains("light-mode")?"dark":"light";localStorage.setItem(themeKey,nextTheme);themeToggle.style.setProperty("--sheen","120%");applyTheme(nextTheme);setTogglePointer(nextTheme==="light"?26:74);window.setTimeout(()=>themeToggle.style.setProperty("--sheen","-120%"),260)}); themeToggle.addEventListener("pointermove",(event)=>{handleTogglePointer(event);moveEye(event.clientX,event.clientY)},{passive:true});themeToggle.addEventListener("pointerenter",(event)=>{handleTogglePointer(event);moveEye(event.clientX,event.clientY)},{passive:true});themeToggle.addEventListener("pointerleave",()=>{setTogglePointer(document.body.classList.contains("light-mode")?26:74);eyeIris.style.setProperty("--iris-x","-50%");eyeIris.style.setProperty("--iris-y","-50%")}); searchButton.addEventListener("click",filterIssues);searchInput.addEventListener("input",filterIssues);chips.forEach((chip)=>chip.addEventListener("click",()=>{searchInput.value=chip.dataset.term||"";filterIssues()}));videoButtons.forEach((button)=>button.addEventListener("click",()=>activateVideo(button))); retroSearchButton.addEventListener("click",()=>filterRetroGames(retroSearchInput.value.trim(),document.querySelector(".retro-filter.active")?.dataset.retroFilter||"الكل"));retroSearchInput.addEventListener("input",()=>filterRetroGames(retroSearchInput.value.trim(),document.querySelector(".retro-filter.active")?.dataset.retroFilter||"الكل"));retroFilters.forEach((filterButton)=>filterButton.addEventListener("click",()=>{retroFilters.forEach((item)=>item.classList.remove("active"));filterButton.classList.add("active");filterRetroGames(retroSearchInput.value.trim(),filterButton.dataset.retroFilter||"الكل")})); if("ontouchstart" in window){themeToggle.addEventListener("touchstart",()=>{eyeIris.style.setProperty("--iris-x","-44%");eyeIris.style.setProperty("--iris-y","-50%")},{passive:true})}
+    </script>
+  </body>
+</html>
